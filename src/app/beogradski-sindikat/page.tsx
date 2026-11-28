@@ -7,7 +7,7 @@ export default function ArtistPage() {
 
       <ul>
         <li>
-          <Link href="/beogradski-sindikat/balada-disidenta">Balada Disidenta</Link>
+          <Link href="/beogradski-sindikat/balada-disidenta">1. Balada Disidenta</Link>
         </li>
       </ul>
     </>

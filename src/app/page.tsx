@@ -3,7 +3,7 @@ import Link from 'next/link';
 export default function Home() {
   return (
     <>
-      <h1 className="text-2xl mb-8">artists</h1>
+      <h1 className="text-2xl mb-8">Artists</h1>
 
       <ul className="flex flex-col gap-4">
         <li>

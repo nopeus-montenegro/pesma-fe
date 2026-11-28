@@ -7,7 +7,7 @@ export default function ArtistPage() {
 
       <ul>
         <li>
-          <Link href="/miladin-sobic/dzemper-za-vinograd">Džemper za vinograd</Link>
+          <Link href="/miladin-sobic/dzemper-za-vinograd">1. Džemper za vinograd</Link>
         </li>
       </ul>
     </>

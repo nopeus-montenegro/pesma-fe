@@ -1,6 +1,26 @@
 @import 'tailwindcss';
 
+/* Default: dark */
 :root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+/* System preference: light (only when user hasn't chosen manually) */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --background: #ffffff;
+    --foreground: #000000;
+  }
+}
+
+/* Manual overrides */
+:root[data-theme="light"] {
+  --background: #ffffff;
+  --foreground: #000000;
+}
+
+:root[data-theme="dark"] {
   --background: #000000;
   --foreground: #ffffff;
 }
@@ -21,9 +41,11 @@ body {
   flex-direction: column;
   color: var(--foreground);
   background: var(--background);
-  font-family: 'Fira Code', Courier, monospace;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.5rem;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: color 0.4s, background 0.4s;
 }
 
 * {
@@ -37,4 +59,8 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+h1 {
+  font-size: 2rem;
 }

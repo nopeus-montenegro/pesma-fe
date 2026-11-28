@@ -7,7 +7,7 @@ export default function ArtistPage() {
 
       <ul>
         <li>
-          <Link href="/marcelo/jbg">JBG</Link>
+          <Link href="/marcelo/jbg">1. JBG</Link>
         </li>
       </ul>
     </>
