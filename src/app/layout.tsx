@@ -23,7 +23,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       </head>
 
       <body className="py-36">
-        <main className="flex flex-col w-3xl mx-auto">{children}</main>
+        <main className="flex flex-col gap-4 w-3xl mx-auto">{children}</main>
 
         <ThemeToggle />
       </body>

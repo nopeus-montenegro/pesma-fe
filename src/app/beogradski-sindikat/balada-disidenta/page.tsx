@@ -1,7 +1,13 @@
+import Link from 'next/link';
+
 export default function SongPage() {
   return (
     <>
       <h1 className="text-2xl mb-8">Balada Disidenta</h1>
+
+      <Link href="https://open.spotify.com/track/1PjhXKV0OiE8NxbpmpqVi4?si=482e9c8069ff460f" target="_blanc">Spotify</Link>
+
+      <Link href="https://www.musixmatch.com/lyrics/Beogradski-Sindikat/Balada-disidenta" target="_blanc">Text & Translation</Link>
 
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
